@@ -1,0 +1,38 @@
+body{
+ 
+    background-color: aliceblue;
+    
+}
+header
+{
+    background-color:rgb(195, 211, 252)!important;
+}
+footer
+{
+    background-color:rgb(18, 44, 77);
+}
+main{
+    flex: 1 0 auto;
+}
+main .usama .btn
+{
+    min-width: 65%;
+    margin-left: 15%;
+    position: relative;
+    bottom: 10%;
+}
+.border
+{
+    border-color:rgb(18, 44, 77) ;
+}
+
+.changecolor
+{
+    background-color:rgb(18, 44, 77)!important;
+}
+.usa1
+{
+    min-height: 204px;
+}
+
+
